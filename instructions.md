@@ -3,8 +3,7 @@ Create a function called `filterStrings`. This function should take two paramete
 - `words` - an array of strings
 - `maxLength` - the max length
 
-The function should return an array of all the words that are shorter than or equal to the given max length. 
-
+The function should return an array of all the words that are shorter than or equal to the given max
   
 
  **For example:**
